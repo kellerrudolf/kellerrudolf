@@ -14,6 +14,6 @@ Salut, moi c’est Rudolf. Je ne code pas : je dis à Claude (une IA) ce que je 
 
 Les deux jeux Roblox sont ouverts à partir de 16 ans.
 
-Pour ceux qui utilisent Claude Code, il y a [Sénèque](https://github.com/rudolfkeller81-cloud/seneque) : tu lui poses une question, il répond avec ses vrais textes.
+Pour ceux qui utilisent Claude Code : [Marc Aurèle](https://github.com/rudolfkeller81-cloud/marc-aurele), [Épictète](https://github.com/rudolfkeller81-cloud/epictete) et [Sénèque](https://github.com/rudolfkeller81-cloud/seneque) répondent à tes questions avec leurs vrais textes. [Le conseil](https://github.com/rudolfkeller81-cloud/conseil-stoicien) les réunit tous les trois.
 
 Il y a aussi [une preuve de maths](https://github.com/rudolfkeller81-cloud/a254007-proof), écrite par Claude, sur une conjecture de 2015. Aucun mathématicien ne l’a encore relue.
