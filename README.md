@@ -12,6 +12,8 @@ Salut, moi c’est Rudolf. Je ne code pas : je dis à Claude (une IA) ce que je 
 <a href="https://github.com/kellerrudolf/onde"><img src="images/onde.png" width="49%" alt="Onde : un son et un rond pour respirer, au casque."></a><img src="images/vide.png" width="2%" height="1" alt=""><a href="https://www.roblox.com/games/114974904488450"><img src="images/glace.png" width="49%" alt="Pull a Frozen Car, un jeu Roblox : sors des voitures de la glace."></a>
 </p>
 
+<p><a href="https://github.com/kellerrudolf/onyx-notes"><img src="images/onyx.png" width="100%" alt="Onyx : un outil de notes, gratuit et sans compte."></a></p>
+
 Les deux jeux Roblox sont ouverts à partir de 16 ans.
 
 Pour ceux qui utilisent Claude Code : [Marc Aurèle](https://github.com/kellerrudolf/marc-aurele), [Épictète](https://github.com/kellerrudolf/epictete) et [Sénèque](https://github.com/kellerrudolf/seneque) répondent à tes questions avec leurs vrais textes. [Le conseil](https://github.com/kellerrudolf/conseil-stoicien) les réunit tous les trois.
